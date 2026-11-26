@@ -8,7 +8,7 @@
 <nav aria-label="Menu"><a href="index.html">Support</a><a href="download.html">Get the Mac helper</a><a href="privacy.html" aria-current="page">Privacy policy</a><a lang="ko" href="../privacy.html">한국어</a></nav></div></header>
 <main class="wrap">
 <h1>ScreenHop Privacy Policy</h1>
-<p class="muted">Effective date: November 15, 2026 · Version 1.0</p>
+<p class="muted">Effective date: November 28, 2026 · Version 1.1</p>
 <p>Code Black Inc. (“we”) handles your information in the iPad app ScreenHop and the Mac helper ScreenHop Host (together, “the apps”) as described below.</p>
 
 <h2>1. Personal information we collect: none</h2>
@@ -16,6 +16,7 @@
 <li>The apps do not collect personal information and send nothing to our servers. There are no accounts or sign-ups, and we run no relay servers.</li>
 <li>The apps use no advertising, analytics or tracking SDKs. They do not show an App Tracking Transparency (ATT) prompt.</li>
 <li><strong>Your Mac’s screen contents, keyboard, mouse and touch input, clipboard, sound and SSH terminal contents</strong> travel encrypted only between your iPad and your Mac (or the SSH server you specify). We do not collect them on our servers and do not permanently record session contents to files (except device memory used to display the screen, and content you yourself copy and paste).</li>
+<li>In-app purchases (the 7-day free trial and Remote Screen Lifetime) are processed by Apple (App Store). We don't receive payment details or Apple Account information; the app checks a purchase only on the device.</li>
 </ul>
 
 <h2>2. Information stored only on your devices</h2>
@@ -25,20 +26,26 @@
 <tr><td>SSH host details (name, address, port, user)</td><td>Terminal connections</td><td>iPad app data</td></tr>
 <tr><td>SSH passwords and private keys</td><td>SSH authentication</td><td>iPad Keychain (this device only)</td></tr>
 <tr><td>Mac helper: the Mac’s identity key, paired iPads’ names and public keys, settings</td><td>Allow only paired iPads, encrypted connections</td><td>Mac Keychain (this Mac only) and app settings. Removed when you unpair the iPad from the menu bar › Paired iPads</td></tr>
+<tr><td>Remote screen pass status (lifetime pass owned, trial start time, number of remote screen connections during the trial)</td><td>Showing the time left, keeping a purchase working offline, explaining the pass</td><td>iPad app data</td></tr>
+<tr><td>Whether the one-time offer was shown</td><td>Never showing it again</td><td>iPad app data</td></tr>
 <tr><td>Settings</td><td>App features</td><td>iPad app data</td></tr></tbody></table>
 <p>This information is not sent to us. Deleting the app removes its data (Keychain items may remain under iPadOS policy; you can remove a paired Mac’s trust key with Forget under Settings › Paired Macs, SSH passwords by deleting the host, and SSH private keys under Terminal › Key management).</p>
+<p>The free trial’s start time follows your Apple Account’s purchase record (App Store), so reinstalling the app doesn’t restart the trial.</p>
 
 <h2>3. Local network</h2>
 <p>The apps ask for the iPadOS Local Network permission to find Macs (and SSH machines) on the same Wi-Fi. Information about discovered devices is used only on your device to show the list.</p>
 
-<h2>4. Children</h2>
+<h2>4. Notifications</h2>
+<p>When you start the 7-day free trial, the app asks for notification permission. If you allow it, one notification scheduled on the device reminds you 24 hours before the trial ends. It never goes through our servers, and buying Remote Screen Lifetime removes it. You can turn it off anytime in iPad Settings › Notifications.</p>
+
+<h2>5. Children</h2>
 <p>The apps are not directed to children and do not collect children’s information.</p>
 
-<h2>5. Contact</h2>
+<h2>6. Contact</h2>
 <p>Because we hold no information that can identify you, there is nothing on our side to access or delete on request.</p>
 <p>Contact: <a href="mailto:support@codeblack.co.kr">support@codeblack.co.kr</a> · Support: <a href="index.html">https://dr-coton.com/screenhop-support/en/</a></p>
 
-<h2>6. Changes</h2>
+<h2>7. Changes</h2>
 <p>If we add features that involve collection, such as advertising, we will update this policy before the app update and tell you in the app.</p>
 </main>
 <footer class="wrap foot">Code Black Inc. · <a href="mailto:support@codeblack.co.kr">support@codeblack.co.kr</a></footer></body></html>

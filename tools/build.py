@@ -180,7 +180,7 @@ KO["download"] = f"""
 
 KO["privacy"] = f"""
 <h1>ScreenHop 개인정보 처리방침</h1>
-<p class="muted">시행일: {effective("ko")} · 버전 1.0</p>
+<p class="muted">시행일: {effective("ko")} · 버전 1.1</p>
 <p>Code Black Inc.(이하 “회사”)는 iPad 앱 ScreenHop과 Mac 도우미 ScreenHop Host(이하 “앱”)에서 이용자의 개인정보를 다음과 같이 처리합니다.</p>
 
 <h2>1. 수집하는 개인정보: 없음</h2>
@@ -188,6 +188,7 @@ KO["privacy"] = f"""
 <li>앱은 개인정보를 수집하지 않으며, 회사 서버로 어떤 정보도 보내지 않습니다. 계정·회원가입이 없고, 회사가 운영하는 중계 서버도 없습니다.</li>
 <li>광고, 분석, 추적 SDK를 쓰지 않습니다. 앱 추적 투명성(ATT) 요청도 하지 않습니다.</li>
 <li><strong>Mac 화면 내용, 키보드·마우스·터치 입력, 클립보드, 소리, SSH 터미널 내용</strong>은 이용자의 iPad와 이용자의 Mac(또는 이용자가 지정한 SSH 서버) 사이에서만 암호화되어 오갑니다. 회사 서버로 수집하지 않으며, 세션 내용을 파일 등으로 영구 기록하지 않습니다(화면 표시를 위한 기기 메모리, 이용자가 직접 복사·붙여넣기한 내용은 예외).</li>
+<li>인앱 구매(7일 무료 체험, 원격 화면 평생 이용권)의 결제와 구매 기록은 Apple(App Store)이 처리합니다. 회사는 결제 정보나 Apple 계정 정보를 받지 않으며, 앱은 구매가 유효한지 기기 안에서만 확인합니다.</li>
 </ul>
 
 <h2>2. 기기 안에만 저장되는 정보</h2>
@@ -197,20 +198,26 @@ KO["privacy"] = f"""
 <tr><td>SSH 호스트 정보(이름·주소·포트·사용자)</td><td>터미널 연결</td><td>iPad 앱 데이터</td></tr>
 <tr><td>SSH 비밀번호·개인 키</td><td>SSH 인증</td><td>iPad Keychain(이 기기에만)</td></tr>
 <tr><td>Mac 도우미: Mac의 신원 키, 페어링한 iPad의 이름·공개 키, 설정</td><td>페어링한 iPad만 연결 허용, 암호화 연결</td><td>Mac Keychain(이 Mac에만)·Mac 앱 설정. 메뉴 막대 › 페어링된 iPad에서 페어링 해제하면 지워짐</td></tr>
+<tr><td>원격 화면 이용권 상태(평생 이용권 여부, 무료 체험 시작 시각, 체험 중 원격 화면 연결 횟수)</td><td>체험 남은 기간 표시, 오프라인에서도 구매한 기능 사용, 이용권 화면 안내</td><td>iPad 앱 데이터</td></tr>
+<tr><td>할인 안내를 보여 줬는지 여부</td><td>같은 안내를 다시 보이지 않기</td><td>iPad 앱 데이터</td></tr>
 <tr><td>설정</td><td>앱 기능</td><td>iPad 앱 데이터</td></tr></tbody></table>
 <p>이 정보는 회사로 전송되지 않습니다. 앱을 삭제하면 앱 데이터가 지워집니다(Keychain 항목은 iPadOS 정책에 따라 남을 수 있으며, 페어링한 Mac의 신뢰 키는 설정 › 페어링한 Mac에서 잊기로, SSH 비밀번호는 호스트 삭제로, SSH 개인 키는 터미널 › 키 관리에서 삭제로 지울 수 있습니다).</p>
+<p>무료 체험 시작 시각은 Apple 계정의 구매 기록(App Store)을 따르므로, 앱을 다시 설치해도 체험 기간은 새로 시작되지 않습니다.</p>
 
 <h2>3. 로컬 네트워크</h2>
 <p>같은 Wi-Fi의 Mac(및 SSH 기기)을 찾기 위해 iPadOS 로컬 네트워크 권한을 요청합니다. 찾은 기기 정보는 기기 안에서 목록 표시에만 씁니다.</p>
 
-<h2>4. 아동</h2>
+<h2>4. 알림</h2>
+<p>7일 무료 체험을 시작할 때 알림 권한을 묻습니다. 허용하면 체험이 끝나기 24시간 전에 기기 안에서 예약한 알림 1개를 보냅니다. 알림은 회사 서버를 거치지 않으며, 평생 이용권을 사면 예약된 알림을 지웁니다. iPad 설정 › 알림에서 언제든 끌 수 있습니다.</p>
+
+<h2>5. 아동</h2>
 <p>앱은 아동을 대상으로 하지 않으며 아동의 정보를 수집하지 않습니다.</p>
 
-<h2>5. 문의</h2>
+<h2>6. 문의</h2>
 <p>회사는 이용자를 식별할 수 있는 정보를 보관하지 않으므로 열람·삭제 요청 대상 정보가 회사에 없습니다.</p>
 <p>문의: {mail("ko")} · 지원: <a href="index.html">{BASE}</a></p>
 
-<h2>6. 변경</h2>
+<h2>7. 변경</h2>
 <p>향후 광고 등 수집이 생기는 기능을 추가하면 앱 업데이트 전에 이 방침을 고치고 앱 안에서 알립니다.</p>
 """
 
@@ -366,7 +373,7 @@ EN["download"] = f"""
 
 EN["privacy"] = f"""
 <h1>ScreenHop Privacy Policy</h1>
-<p class="muted">Effective date: {effective("en")} · Version 1.0</p>
+<p class="muted">Effective date: {effective("en")} · Version 1.1</p>
 <p>Code Black Inc. (“we”) handles your information in the iPad app ScreenHop and the Mac helper ScreenHop Host (together, “the apps”) as described below.</p>
 
 <h2>1. Personal information we collect: none</h2>
@@ -374,6 +381,7 @@ EN["privacy"] = f"""
 <li>The apps do not collect personal information and send nothing to our servers. There are no accounts or sign-ups, and we run no relay servers.</li>
 <li>The apps use no advertising, analytics or tracking SDKs. They do not show an App Tracking Transparency (ATT) prompt.</li>
 <li><strong>Your Mac’s screen contents, keyboard, mouse and touch input, clipboard, sound and SSH terminal contents</strong> travel encrypted only between your iPad and your Mac (or the SSH server you specify). We do not collect them on our servers and do not permanently record session contents to files (except device memory used to display the screen, and content you yourself copy and paste).</li>
+<li>In-app purchases (the 7-day free trial and Remote Screen Lifetime) are processed by Apple (App Store). We don't receive payment details or Apple Account information; the app checks a purchase only on the device.</li>
 </ul>
 
 <h2>2. Information stored only on your devices</h2>
@@ -383,20 +391,26 @@ EN["privacy"] = f"""
 <tr><td>SSH host details (name, address, port, user)</td><td>Terminal connections</td><td>iPad app data</td></tr>
 <tr><td>SSH passwords and private keys</td><td>SSH authentication</td><td>iPad Keychain (this device only)</td></tr>
 <tr><td>Mac helper: the Mac’s identity key, paired iPads’ names and public keys, settings</td><td>Allow only paired iPads, encrypted connections</td><td>Mac Keychain (this Mac only) and app settings. Removed when you unpair the iPad from the menu bar › Paired iPads</td></tr>
+<tr><td>Remote screen pass status (lifetime pass owned, trial start time, number of remote screen connections during the trial)</td><td>Showing the time left, keeping a purchase working offline, explaining the pass</td><td>iPad app data</td></tr>
+<tr><td>Whether the one-time offer was shown</td><td>Never showing it again</td><td>iPad app data</td></tr>
 <tr><td>Settings</td><td>App features</td><td>iPad app data</td></tr></tbody></table>
 <p>This information is not sent to us. Deleting the app removes its data (Keychain items may remain under iPadOS policy; you can remove a paired Mac’s trust key with Forget under Settings › Paired Macs, SSH passwords by deleting the host, and SSH private keys under Terminal › Key management).</p>
+<p>The free trial’s start time follows your Apple Account’s purchase record (App Store), so reinstalling the app doesn’t restart the trial.</p>
 
 <h2>3. Local network</h2>
 <p>The apps ask for the iPadOS Local Network permission to find Macs (and SSH machines) on the same Wi-Fi. Information about discovered devices is used only on your device to show the list.</p>
 
-<h2>4. Children</h2>
+<h2>4. Notifications</h2>
+<p>When you start the 7-day free trial, the app asks for notification permission. If you allow it, one notification scheduled on the device reminds you 24 hours before the trial ends. It never goes through our servers, and buying Remote Screen Lifetime removes it. You can turn it off anytime in iPad Settings › Notifications.</p>
+
+<h2>5. Children</h2>
 <p>The apps are not directed to children and do not collect children’s information.</p>
 
-<h2>5. Contact</h2>
+<h2>6. Contact</h2>
 <p>Because we hold no information that can identify you, there is nothing on our side to access or delete on request.</p>
 <p>Contact: {mail("en")} · Support: <a href="index.html">{BASE}en/</a></p>
 
-<h2>6. Changes</h2>
+<h2>7. Changes</h2>
 <p>If we add features that involve collection, such as advertising, we will update this policy before the app update and tell you in the app.</p>
 """
 
